@@ -21,3 +21,11 @@ It supports:
 ---
 
 ## 📂 File Structure
+## How to Run
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/palepu-dhathri/LRU-Cache.git
+   cd LRU-Cache
+
+
